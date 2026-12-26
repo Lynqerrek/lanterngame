@@ -1,0 +1,6 @@
+{
+  "name": "First-Person Lantern Sandbox",
+  "description": "A first-person 3D movement test map with a hand-held swinging brass lantern and articulated hands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
